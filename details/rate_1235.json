@@ -1,0 +1,12 @@
+{
+  "id": "1235",
+  "bank": {
+    "gmgoCd": "1235",
+    "gmgoNm": "용두산",
+    "r1": "부산",
+    "r2": "중구"
+  },
+  "deferredDeposit": null,
+  "installmentSavings": null,
+  "baseDate": null
+}

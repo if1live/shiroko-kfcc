@@ -1,0 +1,18 @@
+{
+  "id": "1344",
+  "bank": {
+    "gmgoCd": "1344",
+    "gmgoNm": "부산북항",
+    "r1": "부산",
+    "r2": "동구"
+  },
+  "deferredDeposit": {
+    "baseDate": "2026/12/10",
+    "products": []
+  },
+  "installmentSavings": {
+    "baseDate": "2026/12/10",
+    "products": []
+  },
+  "baseDate": "2026/12/10"
+}

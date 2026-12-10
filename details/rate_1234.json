@@ -1,0 +1,18 @@
+{
+  "id": "1234",
+  "bank": {
+    "gmgoCd": "1234",
+    "gmgoNm": "부산미래",
+    "r1": "부산",
+    "r2": "중구"
+  },
+  "deferredDeposit": {
+    "baseDate": "2026/12/10",
+    "products": []
+  },
+  "installmentSavings": {
+    "baseDate": "2026/12/10",
+    "products": []
+  },
+  "baseDate": "2026/12/10"
+}
