@@ -7,12 +7,12 @@
     "r2": "과천시"
   },
   "deferredDeposit": {
-    "baseDate": "2026/12/10",
+    "baseDate": "2026/12/11",
     "products": [
       {
         "title": "정기예탁금",
         "entries": [
-          {"duration": null, "rate": "2.60"},
+          {"duration": null, "rate": "2.20"},
           {"duration": null, "rate": "2.79"},
           {"duration": null, "rate": "2.50"},
           {"duration": null, "rate": "2.70"},
@@ -29,7 +29,7 @@
     ]
   },
   "installmentSavings": {
-    "baseDate": "2026/12/10",
+    "baseDate": "2026/12/11",
     "products": [
       {
         "title": "정기적금",
@@ -68,5 +68,5 @@
       }
     ]
   },
-  "baseDate": "2026/12/10"
+  "baseDate": "2026/12/11"
 }
