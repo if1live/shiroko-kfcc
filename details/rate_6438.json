@@ -1,0 +1,164 @@
+{
+  "id": "6438",
+  "bank": {
+    "gmgoCd": "6438",
+    "gmgoNm": "한국항공우주산업㈜",
+    "r1": "경남",
+    "r2": "사천시"
+  },
+  "deferredDeposit": {
+    "baseDate": "2026/12/22",
+    "products": [
+      {
+        "title": "정기예탁금",
+        "entries": [
+          {"duration": null, "rate": "3.00"},
+          {"duration": null, "rate": "3.10"},
+          {"duration": null, "rate": "3.50"},
+          {"duration": null, "rate": "3.65"},
+          {"duration": null, "rate": "3.85"},
+          {"duration": null, "rate": "3.85"},
+          {"duration": null, "rate": "3.65"},
+          {"duration": null, "rate": "3.65"}
+        ]
+      },
+      {
+        "title": "Block예금",
+        "entries": [
+          {"duration": 0, "rate": "0.10"},
+          {"duration": 3, "rate": "3.10"},
+          {"duration": 6, "rate": "3.50"},
+          {"duration": 12, "rate": "3.65"},
+          {"duration": 24, "rate": "3.65"},
+          {"duration": 36, "rate": "3.65"}
+        ]
+      },
+      {
+        "title": "자유자재정기예금Ⅱ",
+        "entries": [
+          {"duration": 1, "rate": "2.90"},
+          {"duration": 3, "rate": "3.00"},
+          {"duration": 6, "rate": "3.40"},
+          {"duration": 9, "rate": "3.40"},
+          {"duration": 12, "rate": "3.65"},
+          {"duration": 18, "rate": "3.55"},
+          {"duration": 24, "rate": "3.55"},
+          {"duration": 30, "rate": "3.55"},
+          {"duration": 36, "rate": "3.55"}
+        ]
+      },
+      {
+        "title": "MG우리아이예금",
+        "entries": [{"duration": 12, "rate": "3.65"}]
+      },
+      {
+        "title": "꿈드림회전정기예탁금",
+        "entries": [
+          {"duration": null, "rate": "3.05"},
+          {"duration": null, "rate": "3.05"},
+          {"duration": null, "rate": "3.15"},
+          {"duration": null, "rate": "3.15"},
+          {"duration": null, "rate": "3.15"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.55"},
+          {"duration": null, "rate": "3.80"}
+        ]
+      },
+      {
+        "title": "MG주거래우대정기예금",
+        "entries": [{"duration": 12, "rate": "1.10"}]
+      }
+    ]
+  },
+  "installmentSavings": {
+    "baseDate": "2026/12/22",
+    "products": [
+      {
+        "title": "정기적금",
+        "entries": [
+          {"duration": 6, "rate": "3.65"},
+          {"duration": 12, "rate": "3.90"},
+          {"duration": 18, "rate": "3.95"},
+          {"duration": 24, "rate": "3.95"},
+          {"duration": 36, "rate": "3.95"},
+          {"duration": 48, "rate": "3.95"},
+          {"duration": 60, "rate": "3.95"}
+        ]
+      },
+      {
+        "title": "MG New정기적금",
+        "entries": [{"duration": 12, "rate": "4.90"}]
+      },
+      {
+        "title": "우리아기첫걸음정기적금",
+        "entries": [{"duration": 12, "rate": "3.00"}]
+      },
+      {
+        "title": "MG뛰어라정기적금",
+        "entries": [{"duration": 12, "rate": "4.20"}]
+      },
+      {
+        "title": "MG희망나눔걸음마적금",
+        "entries": [{"duration": 12, "rate": "4.00"}]
+      },
+      {
+        "title": "MG우리아이적금",
+        "entries": [{"duration": 12, "rate": "3.90"}]
+      },
+      {
+        "title": "자유적립적금",
+        "entries": [
+          {"duration": 1, "rate": "0.00"},
+          {"duration": 6, "rate": "3.50"},
+          {"duration": 12, "rate": "3.75"},
+          {"duration": 18, "rate": "3.65"},
+          {"duration": 24, "rate": "3.65"},
+          {"duration": 36, "rate": "3.65"},
+          {"duration": 48, "rate": "3.65"},
+          {"duration": 60, "rate": "3.65"}
+        ]
+      },
+      {
+        "title": "MG월복리자유적금",
+        "entries": [{"duration": 12, "rate": "4.25"}]
+      },
+      {
+        "title": "Smart 자유적립적금",
+        "entries": [{"duration": 12, "rate": "3.75"}]
+      },
+      {
+        "title": "MG주거래우대자유적금",
+        "entries": [{"duration": 12, "rate": "3.73"}]
+      },
+      {
+        "title": "일일자유적금",
+        "entries": [
+          {"duration": 0, "rate": "0.00"},
+          {"duration": 1, "rate": "3.40"},
+          {"duration": 2, "rate": "3.40"},
+          {"duration": 3, "rate": "3.40"},
+          {"duration": 4, "rate": "3.40"},
+          {"duration": 5, "rate": "3.40"},
+          {"duration": 6, "rate": "3.40"}
+        ]
+      },
+      {
+        "title": "꿈모아상호부금",
+        "entries": [
+          {"duration": 12, "rate": "4.00"},
+          {"duration": 24, "rate": "4.05"},
+          {"duration": 36, "rate": "4.05"}
+        ]
+      },
+      {
+        "title": "My꿈모아자유적금",
+        "entries": [{"duration": 12, "rate": "3.75"}]
+      }
+    ]
+  },
+  "baseDate": "2026/12/22"
+}
